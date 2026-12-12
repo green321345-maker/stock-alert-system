@@ -11,8 +11,8 @@
   },
   "000660.KS": {
     "buy": 0,
-    "sell": 3,
-    "last_signal": "매도 신호"
+    "sell": 2,
+    "last_signal": null
   },
   "MU": {
     "buy": 2,
@@ -20,7 +20,7 @@
     "last_signal": null
   },
   "005930.KS": {
-    "buy": 0,
+    "buy": 1,
     "sell": 2,
     "last_signal": null
   },
