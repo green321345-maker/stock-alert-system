@@ -15,9 +15,9 @@
     "last_signal": null
   },
   "MU": {
-    "buy": 0,
-    "sell": 4,
-    "last_signal": "매도 신호"
+    "buy": 1,
+    "sell": 3,
+    "last_signal": null
   },
   "005930.KS": {
     "buy": 1,
@@ -25,9 +25,9 @@
     "last_signal": null
   },
   "APH": {
-    "buy": 2,
+    "buy": 4,
     "sell": 0,
-    "last_signal": null
+    "last_signal": "매수 신호"
   },
   "JNJ": {
     "buy": 4,
